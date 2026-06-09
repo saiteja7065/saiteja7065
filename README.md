@@ -6,6 +6,19 @@ I build full-stack and AI-powered products. Currently exploring Agentic AI syste
 
 ---
 
+## 💼 Currently Interning At
+
+<img src="https://thedonutai.com/favicon.ico" width="20"/> **[The Donut AI](https://thedonutai.com)** — QA Intern
+
+> The Donut AI is an AI-powered academic workspace for schools and coaching centers — covering lesson planning, assessments, student tracking, and parent communication.
+
+- Executing manual test cycles across product modules
+- Marking pass/fail verdicts and reporting bugs directly to the dev team
+- Feature sign-off responsibility — my approval confirms a feature is production-ready
+- Working on a live, early-stage AI product used by real schools
+
+---
+
 ## 🛠️ Tech Stack
 
 **Frontend**
@@ -37,7 +50,7 @@ Playwright · GitHub Actions · Docker (learning)
 ## 📌 Currently
 
 - 🔭 Building AI-powered products combining full-stack + machine learning
-- 🧪 Working as QA Intern at [The Donut AI](https://thedonutai.com) — AI academic workspace for schools
+- 🧪 QA Intern at The Donut AI — testing a live AI EdTech product
 - 📖 Learning Playwright automation and DevOps
 - 🎯 Targeting software engineering roles — open to full-stack and QA/SDET tracks
 
